@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-to-text"
+version = "0.1.0"
+description = "Local realtime microphone transcription with mlx-whisper"
+requires-python = ">=3.9"
+dependencies = [
+  "mlx-whisper>=0.4.1",
+  "numpy>=1.24",
+  "sounddevice>=0.4.7",
+]
+
+[project.scripts]
+audio-to-text = "audio_to_text.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

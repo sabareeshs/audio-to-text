@@ -1,0 +1,3 @@
+mlx-whisper>=0.4.1
+numpy>=1.24
+sounddevice>=0.4.7
